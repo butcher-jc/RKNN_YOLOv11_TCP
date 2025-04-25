@@ -1,0 +1,6 @@
+/home/orangepi/YOLO/yolov10_rknn_Cpp_video_temp/examples/rknn_yolov10_demo_open/install/rknn_yolov10_demo_Linux/./rknn_yolov10_demo
+/home/orangepi/YOLO/yolov10_rknn_Cpp_video_temp/examples/rknn_yolov10_demo_open/install/rknn_yolov10_demo_Linux/lib/librknnrt.so
+/home/orangepi/YOLO/yolov10_rknn_Cpp_video_temp/examples/rknn_yolov10_demo_open/install/rknn_yolov10_demo_Linux/lib/librga.so
+/home/orangepi/YOLO/yolov10_rknn_Cpp_video_temp/examples/rknn_yolov10_demo_open/install/rknn_yolov10_demo_Linux/.//model/RK3588/yolov10n_zq.rknn
+/home/orangepi/YOLO/yolov10_rknn_Cpp_video_temp/examples/rknn_yolov10_demo_open/install/rknn_yolov10_demo_Linux/.//model/RK3588/yolov10n_fp.rknn
+/home/orangepi/YOLO/yolov10_rknn_Cpp_video_temp/examples/rknn_yolov10_demo_open/install/rknn_yolov10_demo_Linux/.//model/RK3588/yolov10n_i8.rknn

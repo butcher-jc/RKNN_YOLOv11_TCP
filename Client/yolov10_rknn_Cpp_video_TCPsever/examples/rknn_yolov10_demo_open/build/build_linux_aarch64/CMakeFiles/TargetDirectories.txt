@@ -1,0 +1,7 @@
+/home/orangepi/YOLO/yolov10_rknn_Cpp_video_temp/examples/rknn_yolov10_demo_open/build/build_linux_aarch64/CMakeFiles/rknn_yolov10_demo.dir
+/home/orangepi/YOLO/yolov10_rknn_Cpp_video_temp/examples/rknn_yolov10_demo_open/build/build_linux_aarch64/CMakeFiles/edit_cache.dir
+/home/orangepi/YOLO/yolov10_rknn_Cpp_video_temp/examples/rknn_yolov10_demo_open/build/build_linux_aarch64/CMakeFiles/rebuild_cache.dir
+/home/orangepi/YOLO/yolov10_rknn_Cpp_video_temp/examples/rknn_yolov10_demo_open/build/build_linux_aarch64/CMakeFiles/list_install_components.dir
+/home/orangepi/YOLO/yolov10_rknn_Cpp_video_temp/examples/rknn_yolov10_demo_open/build/build_linux_aarch64/CMakeFiles/install.dir
+/home/orangepi/YOLO/yolov10_rknn_Cpp_video_temp/examples/rknn_yolov10_demo_open/build/build_linux_aarch64/CMakeFiles/install/local.dir
+/home/orangepi/YOLO/yolov10_rknn_Cpp_video_temp/examples/rknn_yolov10_demo_open/build/build_linux_aarch64/CMakeFiles/install/strip.dir
