@@ -6,7 +6,6 @@
 #include <unistd.h>
 #include <vector>
 
-#include <opencv2/highgui.hpp>
 
 typedef signed char int8_t;
 typedef unsigned int uint32_t;
