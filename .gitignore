@@ -1,0 +1,20 @@
+# Python
+__pycache__/
+*.pyc
+
+# C/C++ build artifacts
+build/
+cmake-build-*/
+CMakeFiles/
+CMakeCache.txt
+*.o
+*.a
+*.so
+
+# Local runtime outputs
+*.log
+*.tmp
+
+# Common large/generated dirs in this repo
+Client/yolov10_rknn_Cpp_video_TCPsever/examples/rknn_yolov10_demo_open/build/
+Client/yolov10_rknn_Cpp_video_TCPsever/examples/rknn_yolov10_demo_open/install/
